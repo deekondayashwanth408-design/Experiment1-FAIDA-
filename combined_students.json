@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "name": "Ravi",
+        "marks": {
+            "math": 90,
+            "science": 85,
+            "english": 88,
+            "computer": 95
+        },
+        "total": 358,
+        "percentage": 89.5,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Raju",
+        "marks": {
+            "math": 75,
+            "science": 80,
+            "english": 70,
+            "computer": 85
+        },
+        "total": 310,
+        "percentage": 77.5,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Kiran",
+        "marks": {
+            "math": 45,
+            "science": 55,
+            "english": 60,
+            "computer": 50
+        },
+        "total": 210,
+        "percentage": 52.5,
+        "grade": "D",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Arjun",
+        "marks": {
+            "math": 95,
+            "science": 92,
+            "english": 89,
+            "computer": 98
+        },
+        "total": 374,
+        "percentage": 93.5,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Manoj",
+        "marks": {
+            "math": 65,
+            "science": 70,
+            "english": 75,
+            "computer": 80
+        },
+        "total": 290,
+        "percentage": 72.5,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "phone": "(254)954-1289",
+            "city": "Roscoeview",
+            "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Suresh",
+        "marks": {
+            "math": 88,
+            "science": 90,
+            "english": 85,
+            "computer": 92
+        },
+        "total": 355,
+        "percentage": 88.75,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Karley_Dach@jasper.info",
+            "phone": "1-477-935-8478 x6430",
+            "city": "South Christy",
+            "company": "Considine-Lockman",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Anil",
+        "marks": {
+            "math": 55,
+            "science": 60,
+            "english": 50,
+            "computer": 65
+        },
+        "total": 230,
+        "percentage": 57.5,
+        "grade": "D",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Telly.Hoeger@billy.biz",
+            "phone": "210.067.6132",
+            "city": "Howemouth",
+            "company": "Johns Group",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 8,
+        "name": "Varun",
+        "marks": {
+            "math": 78,
+            "science": 82,
+            "english": 80,
+            "computer": 85
+        },
+        "total": 325,
+        "percentage": 81.25,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sherwood@rosamond.me",
+            "phone": "586.493.6943 x140",
+            "city": "Aliyaview",
+            "company": "Abernathy Group",
+            "data_source": "API"
+        }
+    }
+]

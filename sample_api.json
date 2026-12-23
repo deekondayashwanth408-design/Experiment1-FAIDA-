@@ -1,0 +1,90 @@
+[
+    {
+        "id": 1,
+        "email": "ravi@gmail.com",
+        "phone": "9876543210",
+        "address": {
+            "city": "Hyderabad"
+        },
+        "company": {
+            "name": "ABC Technologies"
+        }
+    },
+    {
+        "id": 2,
+        "email": "raju@gmail.com",
+        "phone": "9876543211",
+        "address": {
+            "city": "Siddipet"
+        },
+        "company": {
+            "name": "Tech Solutions"
+        }
+    },
+    {
+        "id": 3,
+        "email": "kiran@gmail.com",
+        "phone": "9876543212",
+        "address": {
+            "city": "Warangal"
+        },
+        "company": {
+            "name": "Digital Systems"
+        }
+    },
+    {
+        "id": 4,
+        "email": "arjun@gmail.com",
+        "phone": "9876543213",
+        "address": {
+            "city": "Hyderabad"
+        },
+        "company": {
+            "name": "Smart Technologies"
+        }
+    },
+    {
+        "id": 5,
+        "email": "manoj@gmail.com",
+        "phone": "9876543214",
+        "address": {
+            "city": "Karimnagar"
+        },
+        "company": {
+            "name": "Future Tech"
+        }
+    },
+    {
+        "id": 6,
+        "email": "suresh@gmail.com",
+        "phone": "9876543215",
+        "address": {
+            "city": "Nizamabad"
+        },
+        "company": {
+            "name": "Cloud Systems"
+        }
+    },
+    {
+        "id": 7,
+        "email": "anil@gmail.com",
+        "phone": "9876543216",
+        "address": {
+            "city": "Medak"
+        },
+        "company": {
+            "name": "Web Solutions"
+        }
+    },
+    {
+        "id": 8,
+        "email": "varun@gmail.com",
+        "phone": "9876543217",
+        "address": {
+            "city": "Sangareddy"
+        },
+        "company": {
+            "name": "AI Technologies"
+        }
+    }
+]   
